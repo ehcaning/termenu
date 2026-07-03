@@ -8,10 +8,8 @@ Quick terminal command menu. Powered by fzf + bat.
 
 ```bash
 # Homebrew
-brew install ehcaning/termenu
-
-# APT (once published)
-sudo apt install termenu
+brew tap ehcaning/tap
+brew install --HEAD ehcaning/tap/termenu
 
 # Go
 go install github.com/ehcaning/termenu@latest
@@ -51,11 +49,11 @@ commands:
 
 ## Shell support
 
-| Shell | Keybinding | Config file |
-|---|---|---|
-| fish | Alt+Q | ~/.config/fish/conf.d/termenu.fish |
-| zsh | Alt+Q | ~/.zshrc |
-| bash | Alt+Q | ~/.bashrc |
-| nushell | Alt+Q | ~/.config/nushell/env.nu |
+| Shell   | Keybinding | Config file                        |
+| ------- | ---------- | ---------------------------------- |
+| fish    | Alt+Q      | ~/.config/fish/conf.d/termenu.fish |
+| zsh     | Alt+Q      | ~/.zshrc                           |
+| bash    | Alt+Q      | ~/.bashrc                          |
+| nushell | Alt+Q      | ~/.config/nushell/env.nu           |
 
 > On macOS the `Alt` key is labeled `Option`. Both work identically.
