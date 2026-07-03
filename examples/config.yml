@@ -1,0 +1,40 @@
+commands:
+  - name: Update system
+    command: brew update && brew upgrade
+    description: Update all Homebrew packages
+
+  - name: Git status
+    command: git status
+    description: Show working tree status
+
+  - name: Git log
+    command: git log --oneline --graph -20
+    description: Show recent git history
+
+  - name: List files
+    command: ls -la
+    description: List all files in current directory
+
+  - name: Docker ps
+    command: docker ps
+    description: List running containers
+
+  - name: Docker compose up
+    command: docker compose up -d
+    description: Start services in background
+
+  - name: System info
+    command: uname -a && sw_vers 2>/dev/null || cat /etc/os-release 2>/dev/null
+    description: Show OS and kernel info
+
+  - name: Disk usage
+    command: df -h
+    description: Show disk usage
+
+  - name: Find large files
+    command: du -sh * | sort -hr | head -10
+    description: Show largest files in current dir
+
+  - name: Processes
+    command: htop
+    description: Interactive process viewer
