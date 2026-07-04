@@ -40,7 +40,7 @@ func (s Shell) HookLines(binPath string) string {
         eval $cmd
     end
 end
-bind \e\qq termenu`, binPath)
+bind \eq termenu`, binPath)
 	case Zsh:
 		return fmt.Sprintf(`termenu() {
     local cmd
@@ -145,6 +145,7 @@ func Install() error {
 	fmt.Printf("Detected shell: %s\n", shell)
 	fmt.Printf("Binary path: %s\n", bin)
 	fmt.Println("Keybinding: Alt+Q (Option+Q on macOS)")
+	fmt.Println("NOTE: Terminal must map Option key to Meta (iTerm2: Profiles > Keys > Left Opt acts as +Esc)")
 	if err := InstallShell(shell, bin); err != nil {
 		return fmt.Errorf("install shell hooks: %w", err)
 	}
